@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "102620235849",
+    "project_id": "todo-da17a",
+    "storage_bucket": "todo-da17a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102620235849:android:54efa46d4d3fc5c0a15798",
+        "android_client_info": {
+          "package_name": "com.examp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnyXlJwqcyxh7SdXIeVhpOFapx-Ky5BPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:102620235849:android:f08881723ac81595a15798",
+        "android_client_info": {
+          "package_name": "com.example.to_do_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnyXlJwqcyxh7SdXIeVhpOFapx-Ky5BPU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
